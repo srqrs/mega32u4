@@ -34,7 +34,6 @@ void setup() {
 
   u8g2.sendBuffer();
 
-
 }
 
 void loop() {
